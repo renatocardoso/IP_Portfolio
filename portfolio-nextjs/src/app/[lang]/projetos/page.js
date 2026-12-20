@@ -32,6 +32,7 @@ const projetosAdicionais = todosOsProjetosData.filter((p) => !slugsNaOrdem.has(p
 const todosOsProjetos = [...projetosOrdenados, ...projetosAdicionais].map((p) => ({
     slug: p.slug,
     title: p.title,
+    title_en: p.title_en,
     img: p.thumbnail,
     category: p.category,
     tags: p.tags
@@ -58,7 +59,7 @@ export default function Projetos() {
                 {projetosFiltrados.map((projeto) => (
                     <ProjectCard
                         key={`${projeto.category}-${projeto.slug}`}
-                        title={projeto.title}
+                        title={lang === "en" ? (projeto.title_en || projeto.title) : projeto.title}
                         img={projeto.img}
                         href={`/${lang}/${projeto.category}/${projeto.slug}`}
                     />
