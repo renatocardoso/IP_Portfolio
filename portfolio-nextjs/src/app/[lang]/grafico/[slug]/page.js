@@ -119,7 +119,7 @@ export default function ProjetoDetalheGrafico() {
                         <h2 className="text-[1.4rem] md:text-[1.6rem] mt-0 mb-4 font-normal leading-tight whitespace-pre-line">
                             {contentLang === "pt" ? projeto.title : projeto.title_en || projeto.title}
                         </h2>
-                        <p className="mt-2 font-bold">{projeto.client}</p>
+                        {projeto.client && <p className="mt-2 font-bold">{projeto.client}</p>}
                         <p className="mt-1 font-bold">{projeto.year}</p>
                     </div>
 
@@ -133,7 +133,15 @@ export default function ProjetoDetalheGrafico() {
                                         {chunk}
                                     </strong>
                                 ) : (
-                                    chunk
+                                    chunk.split("*").map((subChunk, subIdx) =>
+                                        subIdx % 2 === 1 ? (
+                                            <em key={`${index}-${subIdx}`} className="italic">
+                                                {subChunk}
+                                            </em>
+                                        ) : (
+                                            subChunk
+                                        )
+                                    )
                                 )
                             )}
                     </div>

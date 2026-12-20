@@ -74,37 +74,38 @@ This fantasy, linked to our search for comfort and a desire to feel protected, a
     },
     {
         slug: "jam",
-        title: "Jam",
-        title_en: "Jam",
-        desc_pt: `**Contexto:** Uma parceria estratégica multidiciplinar entre um fabricante de móveis e uma grande marca de varejo.
+        title: "Jam, Chillibeans",
+        title_en: "Jam, Chillibeans",
+        desc_pt: `Parceria estratégica multidisciplinar entre um fabricante de móveis e uma grande marca de varejo.
 
-**O Briefing e a Pesquisa:** O processo começou com uma pesquisa sobre o varejo e o posicionamento de uma importante marca brasileira de óculos. Ao analisar suas campanhas publicitárias, estilo de vida e a atmosfera dos pontos de venda, capturamos uma identidade urbana, descontraída e sofisticada.
+O processo começou com uma análise do posicionamento de estilo de vida de uma marca brasileira de óculos. Ao analisar suas campanhas publicitárias, curadoria musical e a atmosfera geral das lojas, o processo de descoberta capturou uma identidade urbana, descontraída e sofisticada.
 
-**A Solução de Design:** Um pufe minimalista, revestido em tecido, projetado como uma peça de destaque para espaços de estar modernos. O produto une o estofamento tátil e a marcenaria tradicional com tecnologia criativa por meio de duas características principais:
-• **Utilidade de Dupla Função:** Uma superfície de mesa de madeira integrada e embutida que permite que a peça funcione tanto como um assento confortável quanto como uma superfície de apoio para objetos.
-• **Tecnologia Integrada:** Um sistema de som de alta fidelidade embutido na estrutura do móvel, conectando-se sem fio a dispositivos móveis.
+Em parceria com um designer industrial, projetamos um pufe minimalista revestido em tecido, desenhado como uma peça arquitetônica de destaque para espaços de estar. A ideia conectou o estofamento tátil e a marcenaria tradicional com tecnologia criativa por meio de duas características principais:
+• **Utilidade de Dupla Função:** Uma superfície de mesa de madeira integrada e embutida que permite que a peça funcione perfeitamente tanto como assento confortável quanto como superfície funcional para apoiar objetos.
+• **Tecnologia Integrada:** Um sistema de som de alta fidelidade construído diretamente na estrutura do móvel, conectando-se sem fio e de forma fluida a um aplicativo móvel.
 
-Conecte-se ao seu ritmo, relaxe ao som da sua playlist, praticando seu instrumento ou animando uma jam session com os amigos. O JAM oferece o equilíbrio entre conforto e funcionalidade, amplificando o seu estilo.`,
-        desc_en: `**Context:** Cross-industry strategic partnership between a premium furniture manufacturer and a major retail brand.
+Como Lead Visual & Brand Designer, criei a identidade de marca para o projeto, desde a apresentação para tomada de decisão dos stakeholders até um conceito de logotipo interativo aplicado na interface do aplicativo do produto e na campanha de marketing.`,
+        desc_en: `Cross-industry strategic partnership between a furniture manufacturer and a major retail brand.
 
-**The Brief & Research:** The process began with deep retail ethnography and an audit of a prominent Brazilian eyewear brand’s lifestyle positioning. By analyzing their advertising campaigns, curated background music, and overall store atmosphere, the design captured a relaxed yet sophisticated urban identity.
+The process began with an audit of a Brazilian eyewear brand's lifestyle positioning. By analyzing their advertising campaigns, curated background music, and overall store atmosphere, the discovery process captured a relaxed yet sophisticated urban identity.
 
-**The Design Solution:** A minimalist, fabric-wrapped pouf designed as an architectural accent piece for modern living spaces. The product successfully bridges tactile upholstery and traditional woodworking with creative technology through two core features:
+I partner with an industrial designer to project a minimalist, fabric-wrapped pouf designed as an architectural accent piece for living spaces. The idea connected tactile upholstery and traditional woodworking with creative technology through two core features:
 • **Dual-Function Utility:** An integrated, built-in wooden tabletop surface that allows the piece to function seamlessly as both comfortable seating and a functional surface to place objects.
-• **Embedded Technology:** A high-fidelity sound system built directly into the furniture structure, connecting wirelessly and seamlessly with mobile devices.
+• **Embedded Technology:** A high-fidelity sound system built directly into the furniture structure, connecting wirelessly and seamlessly with a mobile app.
 
-Connect to your rhythm , whether you're relaxing to your playlist, practicing your instrument, or livening up a jam session with friends, the JAM is the balance between comfort and functionality, amplifying your style.`,
-        client: "Chillibeans",
+As a Lead Visual & Brand designer I created the Brand identity for the project, from the deck presentation to stakeholders decisions to an interactive logo concept to apply in the product app interface and marketing campaign.`,
+        client: "",
         year: "2025",
         category: "produto",
-        thumbnail: "https://utfs.io/f/047OTbUFRaz7MN4IB7ZFZf0VqWm8jut9gQBr5nkscDIzP4NY",
+        thumbnail: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7QpnOVa1c6gedqP1zGVAfm5p4aShYIjUxZb7O",
         tags: ["produto", "identidade-visual"],
         gallery: [
-            { type: "image", src: "https://utfs.io/f/047OTbUFRaz7Hc97OGKVloQp02I6KTBYUJxEknvdFibcR4ta" },
-            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7nBGcGf2EsfXp4APkDSxeUbni7ajqIHY92cCm" },
-            { type: "image", src: "https://utfs.io/f/047OTbUFRaz7c7D6fjnWJGwS0cYtZbunvaj3TUQ1srzDCMOL" },
-            { type: "image", src: "https://utfs.io/f/047OTbUFRaz7xB4zFqJlf3e05zRUFVknwH92JabiDYWxT8Zu" },
-            { type: "image", src: "https://utfs.io/f/047OTbUFRaz75dN6F3jQHPs2FRjySlnmwEXMTJcuNQp1D8Kq" },
+            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7QpnOVa1c6gedqP1zGVAfm5p4aShYIjUxZb7O" },
+            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7UJGDMgoxL96kWlPOEZnVivRFpuo4mhNGcTYb" },
+            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7HxrR99KVloQp02I6KTBYUJxEknvdFibcR4ta" },
+            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7FV8Aqcz9pxOXcuV7PoIw2tiUWMHCykTmh5Sz" },
+            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7ZRG7lc0u0W5PBHYFcEzubtUCfS18V76QjDAp" },
+            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz76IZ263v1JwbRAfjau8DHoFCMlSz4dVnTLKUQ" },
         ]
     },
     {

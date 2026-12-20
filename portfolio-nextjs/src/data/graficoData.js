@@ -313,12 +313,16 @@ export const projetosData = [
     },
     {
         slug: "inga",
-        title: "Inga",
-        title_en: "",
-        desc_pt: ``,
-        desc_en: ``,
-        client: "Inga",
-        year: "2022",
+        title: "Identidade Visual INGA",
+        title_en: "Brand Visual Identity INGA",
+        desc_pt: `Atuei como lead designer na criação da identidade visual para a marca INGA. Tenho uma amizade pessoal com o fundador da marca e já colaboramos anteriormente em projetos multidisciplinares — como o projeto *Matriz Biodiversidade* para a Engie, focado na conservação e gestão da biodiversidade.
+
+A principal atuação da INGA envolve a prestação de serviços de conservação e gestão da biodiversidade para grandes corporações e organizações do terceiro setor. Para representar esse foco, desenvolvi uma identidade visual inspirada na icônica imagem do planeta Terra conhecida como "pálido ponto azul" (*pale blue dot*). Criei um sistema de marca aplicado em todos os materiais de comunicação e integrado aos seus entregáveis — incluindo projetos editoriais para relatórios executivos, templates de apresentação, papelaria e website institucional.`,
+        desc_en: `As the lead designer for the creation of the visual identity for the brand INGA. I have a personal friendship with the brand’s founder, and we have previously collaborated on multidisciplinary projects—such as the *Matriz Biodiversidade* (Biodiversity Matrix) project for Engie, which focuses on biodiversity conservation and management.
+
+INGA’s core offering involves providing services for biodiversity conservation and management to large corporations and third-sector organizations. To represent this focus, I developed a visual identity inspired by the iconic image of planet Earth, known as the "pale blue dot." I created a brand system that was applied across the brand’s communication materials and integrated into its deliverables—including editorial projects for executive reports, presentation templates, stationery, and a corporate website.`,
+        client: "",
+        year: "2025",
         category: "grafico",
         thumbnail: "https://utfs.io/f/047OTbUFRaz7EV1NgTYdhvLqiRcn4ostubf2jQwJKOSr7ACF",
         tags: ["identidade-visual", "grafico", "digital"],
@@ -327,14 +331,11 @@ export const projetosData = [
             { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz71p1v5VddMwjLVHNxPflFCZrvQyRu2XJETBe6" },
             { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7mJUCRzWcr2FUXsKCg4Aux1IBzo3d0mVwpE5M" },
             { type: "image", src: "https://utfs.io/f/047OTbUFRaz7PRDfsjjzGXw7Do8lIs1Cr5m6fhJbFSBKk3NL" },
-            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7g6bbQZ0RIf9yMJhTVPzX86FevaE7UrlA1oqd" },
-            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7nHVajL2EsfXp4APkDSxeUbni7ajqIHY92cCm" },
-            { type: "image", src: "https://utfs.io/f/047OTbUFRaz7TvGOcSk9dtnLquOkbmvAj8x05U1VPwZrK6lB" },
-            { type: "image", src: "https://utfs.io/f/047OTbUFRaz7FUgKPCz9pxOXcuV7PoIw2tiUWMHCykTmh5Sz" },
-            { type: "image", src: "https://utfs.io/f/047OTbUFRaz7ijrZCi7pDgjAfRIF0JvmZqXteduGo2Kyh81P" },
             { type: "image", src: "https://utfs.io/f/047OTbUFRaz7jxxMoREkoUPXq74KDfxlYy23B0TVeW5ciJ8S" },
-            { type: "image", src: "https://utfs.io/f/047OTbUFRaz7QsX7o71c6gedqP1zGVAfm5p4aShYIjUxZb7O" },
             { type: "image", src: "https://utfs.io/f/047OTbUFRaz7eF8toX5bSlRH2oJsrVNA31q5kjEYMZe0BXhc" },
+            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7HcpH89KVloQp02I6KTBYUJxEknvdFibcR4ta" },
+            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7qCs6QlpQYVuvH9R2MEta3qoSm8Bzg1xbFJ56" },
+            { type: "image", src: "https://41fyotqqdf.ufs.sh/f/047OTbUFRaz7CJn7hBkSvMrayNJYT9CV7UzBnWgt0RkFZp1P" },
         ]
     },
     {
